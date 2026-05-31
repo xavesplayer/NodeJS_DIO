@@ -56,8 +56,23 @@ Em cada rodada é sorteado um dos seguintes blocos:
 
 - Os jogadores lançam um dado de 6 lados.
 - O valor obtido é somado ao atributo **Poder**.
-- O jogador derrotado perde 1 ponto.
-- A pontuação nunca pode ficar abaixo de 0.
+- O jogador com o maior resultado vence o confronto.
+
+#### Itens de Ataque
+
+Ao ocorrer um confronto, um item é sorteado aleatoriamente:
+
+- 🐢 **Casco:** o jogador derrotado perde **1 ponto**.
+- 💣 **Bomba:** o jogador derrotado perde **2 pontos**.
+
+A pontuação nunca pode ficar abaixo de **0**.
+
+#### Turbo
+
+Após vencer um confronto, existe a chance de receber um **Turbo**:
+
+- 🚀 O turbo é sorteado aleatoriamente.
+- Quando obtido, concede **+1 ponto** ao vencedor.
 
 ---
 
