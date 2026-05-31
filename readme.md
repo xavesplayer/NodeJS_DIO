@@ -1,103 +1,136 @@
-<h1>Desafio de projeto do Felipão: Mario Kart.JS</h1>
+# 🏎️ Mario Kart.JS
 
-  <table>
-        <tr>
-            <td>
-                <img src="./docs/header.gif" alt="Mario Kart" width="200">
-            </td>
-            <td>
-                <b>Objetivo:</b>
-                <p>Mario Kart é uma série de jogos de corrida desenvolvida e publicada pela Nintendo. Nosso desafio será criar uma lógica de um jogo de vídeo game para simular corridas de Mario Kart, levando em consideração as regras e mecânicas abaixo.</p>
-            </td>
-        </tr>
-    </table>
+<div align="center">
+  <img src="./docs/header.gif" alt="Mario Kart" width="250">
+</div>
 
-<h2>Players</h2>
-      <table style="border-collapse: collapse; width: 800px; margin: 0 auto;">
-        <tr>
-            <td style="border: 1px solid black; text-align: center;">
-                <p>Mario</p>
-                <img src="./docs/mario.gif" alt="Mario Kart" width="60" height="60">
-            </td>
-            <td style="border: 1px solid black; text-align: center;">
-                <p>Velocidade: 4</p>
-                <p>Manobrabilidade: 3</p>
-                <p>Poder: 3</p>
-            </td>
-             <td style="border: 1px solid black; text-align: center;">
-                <p>Peach</p>
-                <img src="./docs/peach.gif" alt="Mario Kart" width="60" height="60">
-            </td>
-            <td style="border: 1px solid black; text-align: center;">
-                <p>Velocidade: 3</p>
-                <p>Manobrabilidade: 4</p>
-                <p>Poder: 2</p>
-            </td>
-              <td style="border: 1px solid black; text-align: center;">
-                <p>Yoshi</p>
-                <img src="./docs/yoshi.gif" alt="Mario Kart" width="60" height="60">
-            </td>
-            <td style="border: 1px solid black; text-align: center;">
-                <p>Velocidade: 2</p>
-                <p>Manobrabilidade: 4</p>
-                <p>Poder: 3</p>
-            </td>
-        </tr>
-        <tr>
-            <td style="border: 1px solid black; text-align: center;">
-                <p>Bowser</p>
-                <img src="./docs/bowser.gif" alt="Mario Kart" width="60" height="60">
-            </td>
-            <td style="border: 1px solid black; text-align: center;">
-                <p>Velocidade: 5</p>
-                <p>Manobrabilidade: 2</p>
-                <p>Poder: 5</p>
-            </td>
-            <td style="border: 1px solid black; text-align: center;">
-                <p>Luigi</p>
-                <img src="./docs/luigi.gif" alt="Mario Kart" width="60" height="60">
-            </td>
-            <td style="border: 1px solid black; text-align: center;">
-                <p>Velocidade: 3</p>
-                <p>Manobrabilidade: 4</p>
-                <p>Poder: 4</p>
-            </td>
-            <td style="border: 1px solid black; text-align: center;">
-                <p>Donkey Kong</p>
-                <img src="./docs/dk.gif" alt="Mario Kart" width="60" height="60">
-            </td>
-            <td style="border: 1px solid black; text-align: center;">
-                <p>Velocidade: 2</p>
-                <p>Manobrabilidade: 2</p>
-                <p>Poder: 5</p>
-            </td>
-        </tr>
-    </table>
+## 📖 Sobre o Projeto
 
-<p></p>
+Este projeto foi desenvolvido como desafio prático da formação Node.js da DIO.
 
-<h3>🕹️ Regras & mecânicas:</h3>
+O objetivo é simular uma corrida inspirada no universo Mario Kart utilizando JavaScript e Node.js, aplicando conceitos fundamentais de lógica de programação, manipulação de objetos, funções, estruturas de decisão e repetição.
 
-<b>Jogadores:</b>
+Durante a corrida, dois personagens competem em uma pista composta por diferentes tipos de desafios, onde seus atributos influenciam diretamente o resultado de cada rodada.
 
-<input type="checkbox" id="jogadores-item" />
-<label for="jogadores-item">O Computador deve receber dois personagens para disputar a corrida em um objeto cada</label>
+---
 
-<b>Pistas:</b>
+## 🎮 Personagens
 
-<ul>
-  <li><input type="checkbox" id="pistas-1-item" /> <label for="pistas-1-item">Os personagens irão correr em uma pista aleatória de 5 rodadas</label></li>
-  <li><input type="checkbox" id="pistas-2-item" /> <label for="pistas-2-item">A cada rodada, será sorteado um bloco da pista que pode ser uma reta, curva ou confronto</label>
-    <ul>
-      <li><input type="checkbox" id="pistas-2-1-item" /> <label for="pistas-2-1-item">Caso o bloco da pista seja uma RETA, o jogador deve jogar um dado de 6 lados e somar o atributo VELOCIDADE, quem vencer ganha um ponto</label></li>
-      <li><input type="checkbox" id="pistas-2-2-item" /> <label for="pistas-2-2-item">Caso o bloco da pista seja uma CURVA, o jogador deve jogar um dado de 6 lados e somar o atributo MANOBRABILIDADE, quem vencer ganha um ponto</label></li>
-      <li><input type="checkbox" id="pistas-2-3-item" /> <label for="pistas-2-3-item">Caso o bloco da pista seja um CONFRONTO, o jogador deve jogar um dado de 6 lados e somar o atributo PODER, quem perder, perde um ponto</label></li>
-      <li><input type="checkbox" id="pistas-2-3-item" /> <label for="pistas-2-3-item">Nenhum jogador pode ter pontuação negativa (valores abaixo de 0)</label></li>
-    </ul>
-  </li>
-</ul>
+| Personagem | Velocidade | Manobrabilidade | Poder |
+|------------|------------|----------------|--------|
+| Mario | 4 | 3 | 3 |
+| Peach | 3 | 4 | 2 |
+| Yoshi | 2 | 4 | 3 |
+| Bowser | 5 | 2 | 5 |
+| Luigi | 3 | 4 | 4 |
+| Donkey Kong | 2 | 2 | 5 |
 
-<b>Condição de vitória:</b>
+---
 
-<input type="checkbox" id="vitoria-item" />
-<label for="vitoria-item">Ao final, vence quem acumulou mais pontos</label>
+## 🕹️ Regras da Corrida
+
+### Jogadores
+
+- O sistema seleciona dois personagens para disputar a corrida.
+- Cada personagem possui atributos próprios.
+
+### Pista
+
+A corrida acontece em uma pista composta por **5 rodadas**.
+
+Em cada rodada é sorteado um dos seguintes blocos:
+
+### 🛣️ Reta
+
+- Os jogadores lançam um dado de 6 lados.
+- O valor obtido é somado ao atributo **Velocidade**.
+- Quem obtiver o maior resultado ganha 1 ponto.
+
+### ↩️ Curva
+
+- Os jogadores lançam um dado de 6 lados.
+- O valor obtido é somado ao atributo **Manobrabilidade**.
+- Quem obtiver o maior resultado ganha 1 ponto.
+
+### ⚔️ Confronto
+
+- Os jogadores lançam um dado de 6 lados.
+- O valor obtido é somado ao atributo **Poder**.
+- O jogador derrotado perde 1 ponto.
+- A pontuação nunca pode ficar abaixo de 0.
+
+---
+
+## 🏆 Condição de Vitória
+
+Ao final das 5 rodadas:
+
+- Vence o personagem que possuir a maior pontuação.
+- Em caso de empate, a corrida termina empatada.
+
+---
+
+## 🚀 Tecnologias Utilizadas
+
+- JavaScript
+- Node.js
+
+---
+
+## ▶️ Como Executar
+
+### Clone o repositório
+
+```bash
+git clone https://github.com/xavesplayer/NodeJS_DIO.git
+```
+
+### Acesse a pasta do projeto
+
+```bash
+cd NodeJS_DIO
+```
+
+### Execute a aplicação
+
+```bash
+node src/index.js
+```
+
+---
+
+## 📚 Conceitos Praticados
+
+Durante o desenvolvimento deste projeto foram aplicados conceitos como:
+
+- Variáveis e constantes
+- Funções
+- Objetos
+- Estruturas condicionais
+- Estruturas de repetição
+- Operadores matemáticos
+- Geração de números aleatórios
+- Organização de código
+- Lógica de programação
+
+---
+
+## 🎯 Objetivo do Desafio
+
+Desenvolver uma simulação de corrida utilizando Node.js para reforçar os conhecimentos fundamentais de JavaScript e lógica de programação através de um projeto prático.
+
+---
+
+## 🔗 Referência
+
+Projeto desenvolvido durante a formação Node.js da DIO.
+
+Repositório base do desafio:
+
+https://github.com/digitalinnovationone/formacao-nodejs/tree/main/03-projeto-mario-kart
+
+---
+
+<div align="center">
+  Feito durante a Formação Node.js da DIO 🚀
+</div>
