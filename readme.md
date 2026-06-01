@@ -31,8 +31,8 @@ Durante a corrida, dois personagens competem em uma pista composta por diferente
 
 ### Jogadores
 
-- O sistema seleciona dois personagens para disputar a corrida.
-- Cada personagem possui atributos próprios.
+- Você seleciona dois personagens para disputar a corrida.
+- Cada personagem possui atributos próprios (altere-os em "player1" e "player2").
 
 ### Pista
 
@@ -58,7 +58,7 @@ Em cada rodada é sorteado um dos seguintes blocos:
 - O valor obtido é somado ao atributo **Poder**.
 - O jogador com o maior resultado vence o confronto.
 
-#### Itens de Ataque
+#### Itens de Ataque (para o modo confronto)
 
 Ao ocorrer um confronto, um item é sorteado aleatoriamente:
 
